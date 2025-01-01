@@ -60,3 +60,7 @@
 # ルーティングをグループ化する
 - https://gin-gonic.com/ja/docs/examples/grouping-routes/
 - 「/v1」、「/v2」の下は、このルーティングみたいなことができる
+
+# カスタム HTTP 設定
+- https://gin-gonic.com/ja/docs/examples/custom-http-config/
+  - HTTPのタイムアウトとかを自分で設定したいときとかに使う
