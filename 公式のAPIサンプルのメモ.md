@@ -22,3 +22,8 @@
     - デフォルトポートは8080
     - 環境変数PORTが優先
     - `router.Run(":3000") `でハードコーディング可能
+# Let's Encrypt のサポート
+- https://gin-gonic.com/ja/docs/examples/support-lets-encrypt/
+  - https://chatgpt.com/share/6775481c-eab4-8008-886b-0009fc17365e
+  - Renderで使う？
+  - 使うなら参考になるかも？
