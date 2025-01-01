@@ -40,3 +40,8 @@
   - 要するに1個ずつFormを取る話
   - 通常：`c.PostForm("key")`
   - デフォルト値を入れれる：`c.DefaultPostForm("key", "defaultValue")`
+
+# PureJSON
+- https://gin-gonic.com/ja/docs/examples/pure-json/
+  - `c.JSON(,)`は**HTML文字をエスケープ**する
+  - `c..PureJSON`だと、エスケープせずにやってくれる
