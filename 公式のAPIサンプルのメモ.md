@@ -45,3 +45,10 @@
 - https://gin-gonic.com/ja/docs/examples/pure-json/
   - `c.JSON(,)`は**HTML文字をエスケープ**する
   - `c..PureJSON`だと、エスケープせずにやってくれる
+
+# SecureJSON
+- https://gin-gonic.com/ja/docs/examples/secure-json/
+- https://chatgpt.com/share/67754d21-ff04-8008-97a2-c6174bd6912b
+  - JSON ハイジャックの話。具体的には↑
+  - まとめると「変なサイトを踏んだ人が、正規のAPIアクセスをしたうえで自分の情報等を外部に送ってしまう」という話
+  - CORSやオブジェクトのレスポンスをしないなら、**使うべきかも**
