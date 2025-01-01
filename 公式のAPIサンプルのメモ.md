@@ -52,3 +52,7 @@
   - JSON ハイジャックの話。具体的には↑
   - まとめると「変なサイトを踏んだ人が、正規のAPIアクセスをしたうえで自分の情報等を外部に送ってしまう」という話
   - CORSやオブジェクトのレスポンスをしないなら、**使うべきかも**
+
+# URLをバインドする
+- https://gin-gonic.com/ja/docs/examples/bind-uri/
+- URLのパスパラメータを**構造体にbindする**ときに、`c.ShouldBindUri(&person)`を使うという話
