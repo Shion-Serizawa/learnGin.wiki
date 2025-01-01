@@ -33,3 +33,10 @@
 - https://gin-gonic.com/ja/docs/examples/multipart-urlencoded-binding/
 - https://chatgpt.com/share/67754968-2da0-8008-b2e2-22bf767030b6
   - 要するに、「Multipart/Urlencode」のFormも、構造体へ簡単にマッピングできるという話
+
+# Multipart/Urlencoded フォーム
+- https://gin-gonic.com/ja/docs/examples/multipart-urlencoded-form/
+- https://chatgpt.com/share/67754a50-c3c0-8008-8f8a-00b666a229b3
+  - 要するに1個ずつFormを取る話
+  - 通常：`c.PostForm("key")`
+  - デフォルト値を入れれる：`c.DefaultPostForm("key", "defaultValue")`
