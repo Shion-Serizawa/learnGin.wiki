@@ -14,3 +14,11 @@
   - 使う方法はシンプルに見える
   - 使うような、使わないような。。。
   - 使うなら自作関数 or ライブラリ探しかなぁ
+
+# GET,POST,PUT,PATCH,DELETE,OPTIONS メソッドを使う
+- https://gin-gonic.com/ja/docs/examples/http-method/
+  - シンプル
+  - 特筆点
+    - デフォルトポートは8080
+    - 環境変数PORTが優先
+    - `router.Run(":3000") `でハードコーディング可能
