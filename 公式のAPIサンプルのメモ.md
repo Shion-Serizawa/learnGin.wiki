@@ -22,8 +22,14 @@
     - デフォルトポートは8080
     - 環境変数PORTが優先
     - `router.Run(":3000") `でハードコーディング可能
+
 # Let's Encrypt のサポート
 - https://gin-gonic.com/ja/docs/examples/support-lets-encrypt/
   - https://chatgpt.com/share/6775481c-eab4-8008-886b-0009fc17365e
   - Renderで使う？
   - 使うなら参考になるかも？
+
+# Multipart/Urlencoded されたデータをバインドする
+- https://gin-gonic.com/ja/docs/examples/multipart-urlencoded-binding/
+- https://chatgpt.com/share/67754968-2da0-8008-b2e2-22bf767030b6
+  - 要するに、「Multipart/Urlencode」のFormも、構造体へ簡単にマッピングできるという話
