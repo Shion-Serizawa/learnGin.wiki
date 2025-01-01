@@ -2,3 +2,10 @@
 - https://gin-gonic.com/ja/docs/examples/using-basicauth-middleware/
   - 本当に昔のBasic認証を使うDEMO
   - geminiくんが回答の共有ができなかったため、リンクはなし
+
+# body を異なる構造体にバインドするには
+- https://gin-gonic.com/ja/docs/examples/bind-body-into-dirrerent-structs/
+  - https://chatgpt.com/share/677543e5-d030-8008-85e7-0a9b44fe8b6d
+  - リクエストの本文を使う系では1回しか取得できないという話
+    - 対象：JSON、XML、...
+    - 対象外：Formとか
