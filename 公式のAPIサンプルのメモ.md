@@ -56,3 +56,7 @@
 # URLをバインドする
 - https://gin-gonic.com/ja/docs/examples/bind-uri/
 - URLのパスパラメータを**構造体にbindする**ときに、`c.ShouldBindUri(&person)`を使うという話
+
+# ルーティングをグループ化する
+- https://gin-gonic.com/ja/docs/examples/grouping-routes/
+- 「/v1」、「/v2」の下は、このルーティングみたいなことができる
