@@ -75,3 +75,9 @@ func bookableDate(
 	field reflect.Value, fieldType reflect.Type, fieldKind reflect.Kind, param string,
 ) bool
 ```
+
+# カスタムミドルウェア
+- https://gin-gonic.com/ja/docs/examples/custom-middleware/
+- [ChatGPTの追加解説](https://chatgpt.com/share/677656ce-6028-8008-aa44-9a0c2ac0633e)
+- 同じく、その名の通り。
+  - Controllerが取得できるような値をcに仕込むこともできる
