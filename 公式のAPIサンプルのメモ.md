@@ -93,3 +93,9 @@ func bookableDate(
 # クエリ文字列のパラメータ
 - https://gin-gonic.com/ja/docs/examples/querystring-param/
 - 1個ずつ取得する方の話
+
+# クエリ文字列のみバインドする
+- https://gin-gonic.com/ja/docs/examples/only-bind-query-string/
+- 通常の`c.ShoudBind`はJSON等を優先する
+  - → `c.ShouldBindQuery(&person)`では、クエリ文字列のみをバインドして、ボディーを無視する
+- クエリ文字列を使いたい場合は、基本コレでいいかもしれない。
