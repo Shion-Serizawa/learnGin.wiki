@@ -85,3 +85,7 @@ func bookableDate(
 # カスタムログファイル
 - https://gin-gonic.com/ja/docs/examples/custom-log-format/
 - nginxみたいに、ログの形式等を変えれる
+
+# クエリ文字列あるいはポストされたデータをバインドする
+- https://gin-gonic.com/ja/docs/examples/bind-query-or-post/
+- クエリパラメータのbindの話
