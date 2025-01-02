@@ -64,3 +64,14 @@
 # カスタム HTTP 設定
 - https://gin-gonic.com/ja/docs/examples/custom-http-config/
   - HTTPのタイムアウトとかを自分で設定したいときとかに使う
+
+# カスタムバリデーション
+- https://gin-gonic.com/ja/docs/examples/custom-validators/
+- その名の通り。
+  - ↓みたいな雰囲気
+```go
+func bookableDate(
+	v *validator.Validate, topStruct reflect.Value, currentStructOrField reflect.Value,
+	field reflect.Value, fieldType reflect.Type, fieldKind reflect.Kind, param string,
+) bool
+```
