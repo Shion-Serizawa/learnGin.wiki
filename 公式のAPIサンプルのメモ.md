@@ -89,3 +89,7 @@ func bookableDate(
 # クエリ文字列あるいはポストされたデータをバインドする
 - https://gin-gonic.com/ja/docs/examples/bind-query-or-post/
 - クエリパラメータのbindの話
+
+# クエリ文字列のパラメータ
+- https://gin-gonic.com/ja/docs/examples/querystring-param/
+- 1個ずつ取得する方の話
