@@ -154,3 +154,7 @@ func bookableDate(
   - 「Should bind」→開発者がerrでハンドリングする
 - バリデーション
   - [バリデーションについてのドキュメント](https://pkg.go.dev/github.com/go-playground/validator/v10#hdr-Baked_In_Validators_and_Tags)
+
+# リダイレクト
+- https://gin-gonic.com/ja/docs/examples/redirects/
+- 内部パス、外部URLの両方に対応
