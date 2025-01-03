@@ -162,3 +162,7 @@ func bookableDate(
 # ログファイルへ書き込むには
 - https://gin-gonic.com/ja/docs/examples/write-log/
 - 通常はコンソールなので、ファイルに変える方法
+
+# 静的ファイルを返す
+- https://gin-gonic.com/ja/docs/examples/serving-static-files/
+- そのまま
