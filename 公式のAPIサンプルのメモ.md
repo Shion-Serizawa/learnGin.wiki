@@ -99,3 +99,7 @@ func bookableDate(
 - 通常の`c.ShoudBind`はJSON等を優先する
   - → `c.ShouldBindQuery(&person)`では、クエリ文字列のみをバインドして、ボディーを無視する
 - クエリ文字列を使いたい場合は、基本コレでいいかもしれない。
+
+# クエリ文字列やフォーム投稿によるパラメータをマッピングする
+- https://gin-gonic.com/ja/docs/examples/map-as-querystring-or-postform/
+- Map時の処理
