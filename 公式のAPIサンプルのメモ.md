@@ -114,3 +114,9 @@ func bookableDate(
 - https://gin-gonic.com/ja/docs/examples/bind-single-binary-with-template/
 - https://chatgpt.com/share/67778a90-6788-8008-bdbe-26e7f29c0b42
   - 静的ファイルもバイナリに入れてしまおう！ という話らしい。
+
+# パスに含まれるパラメータ
+- https://gin-gonic.com/ja/docs/examples/param-in-path/
+- https://chatgpt.com/share/67778b7d-3ed4-8008-9911-5a8f8f8ab7a6
+  - ワイルドカードも使える という話？
+  - ルーターの上から順に評価されていく。
