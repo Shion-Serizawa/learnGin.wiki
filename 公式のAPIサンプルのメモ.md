@@ -120,3 +120,8 @@ func bookableDate(
 - https://chatgpt.com/share/67778b7d-3ed4-8008-9911-5a8f8f8ab7a6
   - ワイルドカードも使える という話？
   - ルーターの上から順に評価されていく。
+
+#　ファイルアップロード
+- [単体](https://gin-gonic.com/ja/docs/examples/upload-file/single-file/)
+- [複数](https://gin-gonic.com/ja/docs/examples/upload-file/multiple-file/)
+  - MDNとかによると、**ファイル名はサーバー側のルールで書き換えるべし**らしい。
