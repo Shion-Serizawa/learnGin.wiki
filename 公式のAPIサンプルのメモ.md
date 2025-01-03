@@ -158,3 +158,7 @@ func bookableDate(
 # リダイレクト
 - https://gin-gonic.com/ja/docs/examples/redirects/
 - 内部パス、外部URLの両方に対応
+
+# ログファイルへ書き込むには
+- https://gin-gonic.com/ja/docs/examples/write-log/
+- 通常はコンソールなので、ファイルに変える方法
