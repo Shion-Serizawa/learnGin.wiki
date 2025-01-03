@@ -140,3 +140,9 @@ func bookableDate(
 # ミドルウェアを利用する
 - https://gin-gonic.com/ja/docs/examples/using-middleware/
 - ミドルウェアのカスタマイズや認証等をグルーピングで差し込む方法等
+
+# ミドルウェア内の Goroutine
+- https://gin-gonic.com/ja/docs/examples/goroutines-inside-a-middleware/
+- GoroutineでAsync処理をするときは「**オリジナルのcontextを使用しない‼️**」
+- 試してみた
+  - [🔧ginのミドルウェアでgoroutine(async)な処理を試しに動かした](https://github.com/Shion-Serizawa/learnGin/commit/b97b93165e00f8906ffa3d5bef40c5a1c5a189da)
