@@ -121,7 +121,7 @@ func bookableDate(
   - ワイルドカードも使える という話？
   - ルーターの上から順に評価されていく。
 
-#　ファイルアップロード
+# ファイルアップロード
 - [単体](https://gin-gonic.com/ja/docs/examples/upload-file/single-file/)
 - [複数](https://gin-gonic.com/ja/docs/examples/upload-file/multiple-file/)
   - MDNとかによると、**ファイル名はサーバー側のルールで書き換えるべし**らしい。
