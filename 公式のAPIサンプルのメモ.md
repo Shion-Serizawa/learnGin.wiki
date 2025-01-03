@@ -136,3 +136,7 @@ func bookableDate(
 - https://gin-gonic.com/ja/docs/examples/query-and-post-form/
 - POSTのFormの処理例
   - クエリ文字列 & フォームデータの**両方**から取得するような例
+
+# ミドルウェアを利用する
+- https://gin-gonic.com/ja/docs/examples/using-middleware/
+- ミドルウェアのカスタマイズや認証等をグルーピングで差し込む方法等
