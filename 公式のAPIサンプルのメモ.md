@@ -131,3 +131,8 @@ func bookableDate(
 - Ginでは、構造体のフィールドに`form`タグを用いることで、フォームデータを簡単にバインドできる。
 - ネストされた構造体は`form`タグを利用可能だが、空の構造体や自己参照の構造体はサポート外。
 - サンプルコードでは、複数の構造体（`StructB`、`StructC`、`StructD`）でネスト構造を使ったフォームデータのバインド例を示している。
+
+# フォーム投稿によるクエリ文字列
+- https://gin-gonic.com/ja/docs/examples/query-and-post-form/
+- POSTのFormの処理例
+  - クエリ文字列 & フォームデータの**両方**から取得するような例
