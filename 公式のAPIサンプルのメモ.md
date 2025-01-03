@@ -109,3 +109,8 @@ func bookableDate(
   - ヘッダーの追加方法
 - https://chatgpt.com/share/677789cc-8fd4-8008-a580-e4f59a0e48d0
   - ChatGPTによる設定内容の解説（設定の中身は少し緩めらしい）
+
+# テンプレートを含めた1つのバイナリをビルドする
+- https://gin-gonic.com/ja/docs/examples/bind-single-binary-with-template/
+- https://chatgpt.com/share/67778a90-6788-8008-bdbe-26e7f29c0b42
+  - 静的ファイルもバイナリに入れてしまおう！ という話らしい。
