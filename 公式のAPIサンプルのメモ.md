@@ -103,3 +103,9 @@ func bookableDate(
 # クエリ文字列やフォーム投稿によるパラメータをマッピングする
 - https://gin-gonic.com/ja/docs/examples/map-as-querystring-or-postform/
 - Map時の処理
+
+# セキュリティ・ヘッダ
+- https://gin-gonic.com/ja/docs/examples/security-headers/
+  - ヘッダーの追加方法
+- https://chatgpt.com/share/677789cc-8fd4-8008-a580-e4f59a0e48d0
+  - ChatGPTによる設定内容の解説（設定の中身は少し緩めらしい）
