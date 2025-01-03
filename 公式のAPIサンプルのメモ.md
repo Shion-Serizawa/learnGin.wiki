@@ -146,3 +146,11 @@ func bookableDate(
 - GoroutineでAsync処理をするときは「**オリジナルのcontextを使用しない‼️**」
 - 試してみた
   - [🔧ginのミドルウェアでgoroutine(async)な処理を試しに動かした](https://github.com/Shion-Serizawa/learnGin/commit/b97b93165e00f8906ffa3d5bef40c5a1c5a189da)
+
+# モデルへのバインディングとバリデーションする
+- https://gin-gonic.com/ja/docs/examples/binding-and-validation/
+- Bindの種類
+  - 「Must bind」→エラー時に自動で400をレスポンスをいれてしまう
+  - 「Should bind」→開発者がerrでハンドリングする
+- バリデーション
+  - [バリデーションについてのドキュメント](https://pkg.go.dev/github.com/go-playground/validator/v10#hdr-Baked_In_Validators_and_Tags)
